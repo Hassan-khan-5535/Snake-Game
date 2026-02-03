@@ -98,7 +98,8 @@ snake_game_c/
 | :--- | :--- |
 | **Hassan Khan** | Core Game Logic, Physics Engine & UI |
 | **Abdur Rehman** | System Architecture & Testing |        
----
-University: COMSATS University Islamabad, Abbottabad Campus
 
+* **Course:** Programming Fundamentals (PF)
+* **University:** COMSATS University Islamabad, Abbottabad Campus
+---
 *This project was developed for academic purposes to demonstrate proficiency in C, algorithm design, and system-level programming.*
